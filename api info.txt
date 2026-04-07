@@ -1,0 +1,3 @@
+https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API key}
+
+API_KEY = d6df27c9a2653680ba1482463c1f3bf5
